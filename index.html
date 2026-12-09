@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aashana Alhat Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, assured, editorial; an independent creative studio's monograph.
+   IDEA: a printed magazine of one person's work: spreads, captions, hairline rules, an index.
+   PICTURE: a layered spread of real work (a reel, a carousel, a newsletter page) laid like prints on a table.
+   COLOUR and TYPE: warm ivory, espresso, soft sand; terracotta only for buttons and key highlights. Cormorant Garamond + Manrope.
+   LAYOUT: wide margins, hairline rules, large previews with captions beneath, light in both themes. */
+:root{color-scheme:light;--bg:#F5F0E8;--sand:#E5D9C9;--ink:#302923;--mute:#6f645a;--line:#d8cbb9;--acc:#A65F4B;--white:#FFFFFF}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,56px)}h2 em,h1 em{font-style:italic;font-weight:400}
+a{color:inherit}
+.band{padding:clamp(64px,9vw,128px) max(6vw,20px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:60ch;font-size:17px;margin:18px 0 0}
+.label{font-size:13px;color:var(--mute);font-weight:500;display:block;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;font:600 15px Manrope;text-decoration:none;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:background .25s,color .25s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:var(--white)}
+.btn.p:hover{background:#8f4f3d;border-color:#8f4f3d}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(245,240,232,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px max(6vw,20px);max-width:none}
+.logo{font:500 26px/1 "Cormorant Garamond",serif;text-decoration:none}
+.logo i{color:var(--acc)}
+.links{display:flex;gap:2px;flex-wrap:wrap}
+.links a{padding:10px 12px;text-decoration:none;color:var(--mute);font-size:14.5px;font-weight:500;transition:color .2s}
+.links a:hover{color:var(--ink)}
+nav .btn{min-height:44px;padding:0 20px}
+@media(max-width:900px){.links{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top">Aashana Alhat<i>.</i></a>
+  <div class="links"><a href="#wilo">Wilo</a><a href="#reels">Reels</a><a href="#carousels">Carousels</a><a href="#newsletters">Newsletters</a><a href="#work">Projects</a><a href="#services">Services</a><a href="#experience">Experience</a></div>
+  <a class="btn p" href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.avail{font-size:14px;color:var(--mute);margin-bottom:26px;display:flex;align-items:center;gap:10px}
+.avail::before{content:"";width:28px;height:1px;background:var(--acc)}
+.hero h1{font-size:clamp(60px,9.5vw,132px);font-weight:400;letter-spacing:-.015em;line-height:.95}
+.hero h1 em{display:block;color:var(--acc)}
+.role{font:italic 400 clamp(22px,2.4vw,28px)/1.3 "Cormorant Garamond",serif;margin:28px 0 0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.spread{position:relative;aspect-ratio:1/1.08;width:100%;max-width:560px;justify-self:end}
+.spread figure{position:absolute;margin:0;background:var(--white);padding:10px;box-shadow:0 1px 0 var(--line),0 24px 48px -28px rgba(48,41,35,.45)}
+.spread img{display:block;width:100%;height:100%;object-fit:cover}
+.spread figcaption{font-size:12.5px;color:var(--mute);padding:8px 2px 0}
+.sp1{left:0;top:8%;width:44%;height:66%}
+.sp2{left:30%;top:0;width:40%;height:52%;z-index:2}
+.sp3{right:0;top:30%;width:46%;height:66%;z-index:3}
+.sp1 img,.sp3 img{height:calc(100% - 30px)}.sp2 img{height:calc(100% - 30px)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.spread{justify-self:center;max-width:440px}}
+</style>
+<header class="band" id="top" style="padding-top:clamp(48px,7vw,96px)">
+<div class="wrap hero">
+  <div>
+    <p class="avail">Available for full-time roles and freelance projects</p>
+    <h1>Aashana <em>Alhat</em></h1>
+    <p class="role">Digital marketing, content strategy, brand campaigns and AI video creative.</p>
+    <p class="lead">I plan, write, design and edit content that makes brands easier to understand: social carousels, B-roll reels, AI-assisted ads and newsletters. Based in Pune, India.</p>
+    <div class="cta"><a class="btn p" href="#reels">View my work</a><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="spread" aria-label="A spread of my work: a reel, a carousel and a newsletter">
+    <figure class="sp1"><img src="posters/r17.jpg" alt="Frame from the reel The Attention Test"><figcaption>Reel, B-roll edit</figcaption></figure>
+    <figure class="sp2"><img src="work/c2-1.jpg" alt="Cover slide of the Customer Journey carousel"><figcaption>Carousel</figcaption></figure>
+    <figure class="sp3"><img src="work/n1.jpg" alt="First page of the Dhanteras Split newsletter" style="object-position:top"><figcaption>Newsletter</figcaption></figure>
+  </div>
+</div>
+</header>
+
+<style>
+.disc{background:var(--sand);padding:26px max(6vw,20px)}
+.disc .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 0;font:italic 400 clamp(20px,2.4vw,26px)/1.3 "Cormorant Garamond",serif}
+.disc span:not(:last-child)::after{content:"·";margin:0 18px;color:var(--acc);font-style:normal}
+</style>
+<div class="disc"><div class="wrap"><span>Social media</span><span>Carousels</span><span>Video editing</span><span>AI video</span><span>UGC ad concepts</span><span>UI and UX</span></div></div>
+
+<style>
+.case{background:var(--white)}
+.chead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end;border-bottom:1px solid var(--line);padding-bottom:36px}
+.chead h2{font-size:clamp(46px,6.4vw,84px);font-weight:400}
+.chead h2 em{color:var(--acc)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;font-size:14.5px}
+.facts dt{color:var(--mute);font-size:13px}.facts dd{margin:2px 0 0;font-weight:500}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.nums div{padding:26px 20px 26px 0}.nums div+div{padding-left:24px;border-left:1px solid var(--line)}
+.nums b{display:block;font:400 clamp(44px,5vw,64px)/1 "Cormorant Garamond",serif;color:var(--acc)}
+.nums span{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.chead{grid-template-columns:1fr}}
+@media(max-width:640px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div:nth-child(3){padding-left:0;border-left:0}.nums div:nth-child(n+3){border-top:1px solid var(--line)}}
+.films{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:48px}
+.film .fr{background:var(--bg);padding:8px}
+.film video{width:100%;aspect-ratio:9/16;display:block;background:var(--ink);object-fit:cover}
+.film small{display:block;font-size:13px;color:var(--acc);font-weight:600;margin-top:16px}
+.film h3{font-size:26px;margin:4px 0 6px}
+.film p{margin:0;color:var(--mute);font-size:14.5px}
+@media(max-width:1000px){.films{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.films{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.film{flex:0 0 78%;scroll-snap-align:start}}
+.proc{margin-top:clamp(64px,8vw,104px)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:28px;border-top:1px solid var(--line)}
+.steps div{padding-top:20px}
+.steps h4{margin:0 0 6px;font:italic 500 26px/1.1 "Cormorant Garamond",serif}
+.steps p{margin:0;color:var(--mute);font-size:14.5px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.boards{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding-bottom:14px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.boards figure{flex:0 0 min(860px,88%);margin:0;scroll-snap-align:start}
+.boards .fr{background:var(--bg);padding:10px}
+.boards img{width:100%;display:block}
+.boards figcaption{font-size:13.5px;color:var(--mute);padding-top:10px}
+.cnote{font-size:13px;color:var(--mute);margin-top:28px}
+</style>
+<section class="band case" id="wilo"><div class="wrap">
+  <div class="chead rv">
+    <div><span class="label">Featured case study · NeoJarvis for Wilo Mather &amp; Platt Pumps · Sep–Nov 2026</span>
+    <h2>Wilo: <em>powering the flow</em></h2>
+    <p class="lead">AI-made product films for a pump manufacturer: from scripts and storyboards to generated scenes, voice-over and the final 9:16 cut. Each film turns an engineering product into a human story, like a waterfall that becomes a home shower, or clean water that reaches a pharma plant.</p></div>
+    <dl class="facts">
+      <div><dt>Client</dt><dd>Wilo Mather &amp; Platt Pumps</dd></div>
+      <div><dt>Agency</dt><dd>NeoJarvis Marketing AI</dd></div>
+      <div><dt>My role</dt><dd>Scripts, storyboards, AI image and video generation, voice-over direction, editing</dd></div>
+      <div><dt>Format</dt><dd>30–40 second vertical films, 9:16</dd></div>
+    </dl>
+  </div>
+  <div class="nums">
+    <div><b>16</b><span>video scripts</span></div>
+    <div><b>13</b><span>pump products covered</span></div>
+    <div><b>4</b><span>AI films shown here</span></div>
+    <div><b>9:16</b><span>made for Reels and Shorts</span></div>
+  </div>
+
+  <div class="films" id="films"></div>
+
+  <div class="proc">
+    <div class="rv"><span class="label">Process</span><h2>From script <em>to screen</em></h2></div>
+    <div class="steps">
+      <div><h4>Script</h4><p>A compendium of 16 timed scripts for 13 products, each with scenes, voice-over and on-screen text.</p></div>
+      <div><h4>Storyboard</h4><p>Every shot framed in 9:16 with its scene note and the client-approved voice-over line.</p></div>
+      <div><h4>Generate</h4><p>AI frames turned into video shots, with the client's real product photos used for the pump hero shots.</p></div>
+      <div><h4>Voice and edit</h4><p>An AI voice-over timed to the shots, then the cut, subtitles, an "AI" label and the Wilo end card.</p></div>
+    </div>
+    <div class="boards" tabindex="0" aria-label="Storyboard pages, scroll sideways">
+      <figure><div class="fr"><img src="wilo/sb-1.jpg" alt="Storyboard for Nature's Power, shots 1 to 4" loading="lazy"></div><figcaption>Storyboard, "Nature's Power", shots 1–4</figcaption></figure>
+      <figure><div class="fr"><img src="wilo/sb-2.jpg" alt="Storyboard for Nature's Power, shots 5 to 8" loading="lazy"></div><figcaption>Storyboard, "Nature's Power", shots 5–8</figcaption></figure>
+      <figure style="flex-basis:min(520px,80%)"><div class="fr"><img src="wilo/scr-02.jpg" alt="Script overview page listing 16 scripts" loading="lazy"></div><figcaption>Script compendium, overview of all 16 scripts</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:end;border-bottom:1px solid var(--line);padding-bottom:28px}
+.stat{text-align:right}
+.stat b{display:block;margin-bottom:10px;font:400 clamp(56px,7vw,88px)/1 "Cormorant Garamond",serif;color:var(--acc)}
+.stat span{font-size:14px;color:var(--mute)}
+@media(max-width:700px){.sh{grid-template-columns:1fr}.stat{text-align:left}}
+.rail{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 2px 20px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.reel{flex:0 0 clamp(240px,23vw,280px);scroll-snap-align:start;margin:0}
+.reel .fr{background:var(--white);padding:8px;box-shadow:0 1px 0 var(--line)}
+.reel video{width:100%;aspect-ratio:9/16;display:block;background:var(--ink);object-fit:cover}
+.reel figcaption{padding-top:16px}
+.reel small{font-size:13px;color:var(--acc);font-weight:600}
+.reel h3{font-size:25px;margin:4px 0 6px}
+.reel p{margin:0;color:var(--mute);font-size:14.5px}
+.nav2{display:flex;gap:10px}
+.nav2 button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background:transparent;color:var(--ink);font-size:18px;cursor:pointer;transition:background .2s,color .2s}
+.nav2 button:hover{background:var(--ink);color:var(--bg)}
+</style>
+<section class="band" id="reels"><div class="wrap">
+  <div class="sh rv">
+    <div><span class="label">Video</span><h2>The <em>editing</em> reel</h2>
+    <p class="lead">B-roll edits for NeoJarvis on Instagram and LinkedIn: shot selection, pacing, transitions, captions and on-screen graphics. Tap a video to play it with sound.</p></div>
+    <div class="stat"><b>18+</b><span>B-roll reels edited for NeoJarvis</span></div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Video reels, scroll sideways"></div>
+  <div class="nav2"><button id="prev" aria-label="Previous reel">←</button><button id="next" aria-label="Next reel">→</button></div>
+</div></section>
+
+<style>
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 40px;margin-top:48px}
+.cc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:end}
+.cc .fr{background:var(--white);padding:10px;box-shadow:0 1px 0 var(--line)}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/5}
+.slides::-webkit-scrollbar{display:none}
+.slides img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;display:block}
+.cbar{display:flex;align-items:center;gap:8px;margin-top:16px}
+.cbar button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:16px;cursor:pointer;transition:border-color .2s}
+.cbar button:hover{border-color:var(--ink)}
+.cbar span{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums;margin-left:6px}
+.cc small{font-size:13px;color:var(--acc);font-weight:600}
+.cc h3{font-size:clamp(26px,2.4vw,30px);margin:6px 0 10px}
+.cc p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:1000px){.cgrid{grid-template-columns:1fr}}
+@media(max-width:560px){.cc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="carousels" style="background:var(--sand)"><div class="wrap">
+  <div class="sh rv" style="border-color:#cdbca6">
+    <div><span class="label">Social design</span><h2>Carousels <em>and</em> posts</h2>
+    <p class="lead">LinkedIn and Instagram carousels I planned, wrote and designed for NeoJarvis, using AI tools in production. Swipe through each one.</p></div>
+    <div class="stat"><b>35+</b><span>carousels and posts in Sep–Oct 2026</span></div>
+  </div>
+  <div class="cgrid" id="cgrid"></div>
+</div></section>
+
+<style>
+.ngrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:48px}
+.nl .fr{background:var(--white);padding:10px;box-shadow:0 1px 0 var(--line)}
+.nl .doc{height:480px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.nl .doc img{width:100%;display:block}
+.nl small{display:block;font-size:13px;color:var(--acc);font-weight:600;margin-top:18px}
+.nl h3{font-size:27px;margin:4px 0 8px}
+.nl p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:900px){.ngrid{grid-template-columns:1fr;gap:56px}.nl .doc{height:440px}}
+</style>
+<section class="band" id="newsletters"><div class="wrap">
+  <div class="sh rv"><div><span class="label">Long form</span><h2>Newsletters <em>and</em> email</h2>
+  <p class="lead">Email newsletters and case-study pages for business decision-makers. Scroll inside each one to read it.</p></div></div>
+  <div class="ngrid" id="ngrid"></div>
+</div></section>
+
+<style>
+.tabs{display:flex;gap:6px 26px;flex-wrap:wrap;margin:36px 0 8px}
+.tabs button{min-height:44px;padding:0;border:0;border-bottom:1px solid transparent;background:transparent;color:var(--mute);font:500 15px Manrope;cursor:pointer;transition:color .2s,border-color .2s}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 40px;margin-top:32px}
+.card{display:flex;flex-direction:column}
+.card .vis{aspect-ratio:4/3;background:var(--sand);overflow:hidden;position:relative}
+.card .vis img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .8s ease}
+.card:hover .vis img{transform:scale(1.025)}
+.mk{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:clamp(18px,3.5vw,40px)}
+.mk .tag{position:absolute;left:16px;top:14px;font-size:12px;color:var(--mute)}
+.pap{background:var(--white);box-shadow:0 1px 0 var(--line),0 18px 36px -24px rgba(48,41,35,.4)}
+.sb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.6vw,16px);width:100%;max-width:440px}
+.sb .pap{padding:8px 8px 10px}
+.sb .fr9{aspect-ratio:9/14;background:var(--bg);display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.sb svg{width:70%;height:auto;display:block}
+.sb b{display:block;font:italic 500 clamp(15px,1.6vw,19px)/1.1 "Cormorant Garamond",serif;margin-top:8px}
+.sb i{display:block;height:4px;border-radius:2px;background:var(--line);margin-top:6px}.sb i+i{width:65%}
+.au{width:100%;max-width:440px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:14px;align-items:start}
+.au .prof{overflow:hidden}.au .bn{height:44px;background:#cdbca6}
+.au .av{width:44px;height:44px;border-radius:50%;background:var(--bg);border:3px solid var(--white);margin:-22px 0 0 12px}
+.au .ln{height:5px;border-radius:3px;background:var(--line);margin:8px 12px 0}.au .ln.s{width:50%}.au .ln:last-child{margin-bottom:14px}
+.au ul{list-style:none;margin:0;padding:12px 14px;font-size:clamp(11px,1.1vw,12.5px);line-height:1.35}
+.au li{display:flex;gap:8px;padding:6px 0;border-bottom:1px solid var(--bg)}.au li:last-child{border:0}
+.au li span{flex:none;width:16px;height:16px;border-radius:50%;border:1px solid var(--acc);color:var(--acc);font-size:10px;display:grid;place-items:center}
+.au li.ok span{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.br{width:100%;max-width:440px;overflow:hidden}
+.br .top{display:flex;gap:5px;padding:9px 10px;background:var(--bg);border-bottom:1px solid var(--line)}.br .top i{width:8px;height:8px;border-radius:50%;background:#cdbca6}
+.br .nv{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--bg)}
+.br .nv b{font:500 15px "Cormorant Garamond",serif}.br .nv span{display:flex;gap:8px}.br .nv span i{width:22px;height:4px;border-radius:2px;background:var(--line)}
+.br .hb{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;padding:14px}
+.br .hb div i{display:block;height:7px;border-radius:3px;background:var(--ink);margin-bottom:6px}.br .hb div i+i{width:70%}.br .hb div em{display:inline-block;margin-top:8px;width:54px;height:16px;border-radius:8px;background:var(--acc)}
+.br .hb>span{background:var(--sand);aspect-ratio:4/3}
+.br .cs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 14px 16px}.br .cs span{aspect-ratio:1;background:var(--bg)}
+.card .meta{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:16px 0 10px;font-size:13px;color:var(--mute)}
+.card .meta b{color:var(--acc);font-weight:600}
+.card h3{font-size:clamp(27px,2.6vw,32px);margin:14px 0 8px}
+.card p{margin:0;color:var(--mute);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:13px;color:var(--ink)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="work" style="background:var(--white)"><div class="wrap">
+  <div class="sh rv"><div><span class="label">Projects</span><h2>Selected <em>projects</em></h2>
+  <p class="lead">Work across B2B marketing, social media, video and AI-assisted advertising.</p></div></div>
+  <div class="tabs" id="tabs" role="group" aria-label="Filter projects"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.svc{margin-top:40px;border-top:1px solid var(--line)}
+.svc div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px;padding:28px 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:clamp(26px,2.8vw,34px)}
+.svc p{margin:0;color:var(--mute);align-self:center}
+@media(max-width:680px){.svc div{grid-template-columns:1fr;gap:8px}}
+</style>
+<section class="band" id="services"><div class="wrap">
+  <div class="rv"><span class="label">Services</span><h2>What I can do <em>for your brand</em></h2>
+  <p class="lead">From the first idea to the published post: planning, writing, designing, editing and posting.</p></div>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+.tl{margin-top:40px;border-top:1px solid var(--line)}
+.job{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:32px;padding:36px 0;border-bottom:1px solid var(--line)}
+.job .when{font-size:14px;color:var(--acc);font-weight:600}
+.job .co{font:500 30px/1.1 "Cormorant Garamond",serif;margin-top:6px}
+.job h3{font:600 17px Manrope;margin-bottom:12px}
+.job ul{margin:0;padding-left:18px;color:var(--mute)}
+.job li{margin-bottom:6px}
+@media(max-width:700px){.job{grid-template-columns:1fr;gap:12px}}
+</style>
+<section class="band" id="experience" style="background:var(--sand)"><div class="wrap">
+  <div class="rv"><span class="label">Background</span><h2><em>Experience</em> and education</h2></div>
+  <div class="tl" style="border-color:#cdbca6">
+    <div class="job" style="border-color:#cdbca6"><div><div class="when">Sep 2026 – Present</div><div class="co">NeoJarvis</div></div><div>
+      <h3>Digital Marketer</h3>
+      <ul>
+        <li>Plan and create content for Instagram, Facebook and LinkedIn for a B2B marketing intelligence company.</li>
+        <li>Build content calendars, content pillars and audience-focused ideas; shape brand messaging for NEO OneView.</li>
+        <li>Edited 18+ B-roll reels: shot selection, pacing, transitions, captions and on-screen graphics.</li>
+        <li>Design carousels, single-image posts and short-form video concepts; explore AI-assisted Reels.</li>
+        <li>Audit the LinkedIn company page, founder profile and website for positioning, content quality and user experience.</li>
+        <li>Support creative reviews, brand consistency and publishing.</li>
+      </ul></div></div>
+    <div class="job" style="border-color:#cdbca6"><div><div class="when">2 months</div><div class="co">Trimitiy Studios Pvt. Ltd.</div></div><div>
+      <h3>Web Development Intern</h3>
+      <ul>
+        <li>Worked with website templates and built web pages.</li>
+        <li>Learned website structure, digital presentation and web development workflows.</li>
+      </ul></div></div>
+    <div class="job" style="border-color:#cdbca6"><div><div class="when">Graduated 2026</div><div class="co">BMCC, Pune</div></div><div>
+      <h3>Bachelor of Computer Applications (BCA)</h3>
+      <ul><li>Brihan Maharashtra College of Commerce · CGPA 8.36</li></ul></div></div>
+  </div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px;margin-top:40px}
+.sk h3{font-size:28px;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills span{border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:14.5px;background:var(--white)}
+@media(max-width:800px){.sk{grid-template-columns:1fr;gap:40px}}
+</style>
+<section class="band" id="skills"><div class="wrap">
+  <div class="rv"><span class="label">Toolkit</span><h2>Skills <em>and</em> tools</h2></div>
+  <div class="sk">
+    <div><h3>Skills</h3><div class="pills" id="skl"></div></div>
+    <div><h3>Tools I use</h3><div class="pills" id="tls"></div></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg)}
+.contact .label{color:#bfb2a3}
+.contact h2{font-size:clamp(46px,7vw,96px);font-weight:400;max-width:14ch}
+.contact h2 em{color:#d7a08f}
+.contact .lead{color:#cfc3b5}
+.cl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:56px;border-top:1px solid #54493f}
+.cl>div{padding:28px 28px 28px 0;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.cl>div+div{padding-left:28px;border-left:1px solid #54493f}
+.cl small{color:#bfb2a3;font-size:13px}
+.cl .v{font:500 24px/1.2 "Cormorant Garamond",serif;overflow-wrap:anywhere}
+.cl .btn{border-color:#8a7c6e;color:var(--bg);min-height:44px;padding:0 18px;font-size:14px}
+.cl .btn:hover{background:var(--bg);color:var(--ink)}
+.cl .btn.p{border-color:var(--acc);color:var(--white)}
+@media(max-width:820px){.cl{grid-template-columns:1fr}.cl>div,.cl>div+div{padding:24px 0;border-left:0;border-bottom:1px solid #54493f}}
+footer{background:var(--ink);color:#a89b8d;font-size:13.5px;padding:0 max(6vw,20px) 32px}
+footer .wrap{border-top:1px solid #54493f;padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <span class="label">Contact</span>
+  <h2>Let's make something people <em>stop scrolling</em> for.</h2>
+  <p class="lead">Open to full-time roles and freelance projects in social media, content and video.</p>
+  <div class="cl">
+    <div><small>Email</small><span class="v">aashanaalhat1@gmail.com</span><button class="btn p" data-copy="aashanaalhat1@gmail.com">Copy email</button></div>
+    <div><small>Phone and WhatsApp</small><span class="v">+91 87677 89249</span><button class="btn" data-copy="+918767789249">Copy number</button></div>
+    <div><small>LinkedIn</small><span class="v">aashana-a-120006327</span><a class="btn" href="https://www.linkedin.com/in/aashana-a-120006327" target="_blank" rel="noopener">View profile ↗</a></div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Aashana Alhat</span><span>Ravet, Pune, Maharashtra</span></div></footer>
+
+<script>
+{
+const svc=[
+ ['Social media management','Content calendars, content pillars, captions and publishing on Instagram, Facebook and LinkedIn.'],
+ ['Carousels and post design','Educational and thought-leadership carousels and single-image creatives with a consistent design system.'],
+ ['Video editing and Reels','Short-form video planning, hooks, scripts, scene planning and editing for Reels and Shorts.'],
+ ['AI video and AI content','AI-assisted Reels, UGC-style product ads and prompt-led visual production.'],
+ ['UI, UX and web','Website and profile audits, clean page layouts and user-friendly digital presentation.'],
+ ['Brand and content strategy','Brand voice, positioning, content frameworks and audience research.']
+];
+document.getElementById('svc').innerHTML=svc.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+
+const F=[
+ {v:'f_pharma',k:'Final film · 30s',t:'Powering the Flow',d:'Water’s journey from river to pharma plant: drawn, treated, filtered and pumped where it’s needed.'},
+ {v:'f_nature',k:'Final film · 34s',t:'Nature’s Power',d:'A waterfall turns into a luxury home shower, powered by Wilo HMHIL and FMHIL pumps.'},
+ {v:'f_data',k:'Animated preview · 40s',t:'More Than Data',d:'Everyday moments in India, and the Wilo pumps cooling the dairy and data centre behind them.'},
+ {v:'f_everyday',k:'Animatic · 30s',t:'Everyday India',d:'A storyboard animatic with music: clean water at home, and the treatment plant behind it.'}
+];
+document.getElementById('films').innerHTML=F.map(f=>`<figure class="film rv" style="margin:0"><div class="fr"><video src="wilo/${f.v}.mp4" poster="wilo/${f.v}.jpg" controls playsinline preload="none"></video></div><small>${f.k}</small><h3>${f.t}</h3><p>${f.d}</p></figure>`).join('');
+document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()})},true);
+
+const R=[
+ {v:'r17',t:'The Attention Test',b:'Best hook',d:'Opens with a bullet-and-watermelon shot and a frame counter, then builds the story with brain scans, an attention graph and cinematic cutaways.'},
+ {v:'r18',t:'Your Creative Is Your Targeting',b:'Fast-paced',d:'Split screens, Ads Manager screens and short persona scenes, cut to the beat of the voiceover.'},
+ {v:'r11',t:'AI Shopping Agents',b:'Cinematic',d:'Hologram shoppers, city scenes and phone screens, layered with on-screen cards over the speaker.'},
+ {v:'r9',t:'TimesFM Footfall Forecast',b:'Explainer',d:'Jewellery stores, rainfall, gold rates and forecast charts: every visual matches the line being spoken.'},
+ {v:'r8',t:'MMM Myths',b:'Motion graphics',d:'A myth-vs-fact format built mostly from animated graphics, charts and bold type.'}
+];
+const rail=document.getElementById('rail');
+rail.innerHTML=R.map(r=>`<figure class="reel"><div class="fr"><video src="videos/${r.v}.mp4" poster="posters/${r.v}.jpg" controls playsinline preload="none"></video></div><figcaption><small>${r.b}</small><h3>${r.t}</h3><p>${r.d}</p></figcaption></figure>`).join('');
+rail.addEventListener('play',e=>{rail.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()})},true);
+const step=d=>{const w=rail.querySelector('.reel').offsetWidth+28;rail.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+const C=[
+ {id:'c1',n:9,t:'100 leads in. 16 visits out.',k:'Data storytelling',d:'A lead-funnel story told with bold numbers, dot grids and a funnel chart.'},
+ {id:'c2',n:10,t:'Customer journey by channel',k:'Story-led carousel',d:'Follows one shopper, Aisha, from Instagram to the store, with photography and clear steps.'},
+ {id:'c3',n:5,t:'Quick wins: data visuals',k:'UI and dashboard design',d:'Dashboard-style slides with charts, KPI cards and a donut breakdown.'},
+ {id:'c4',n:5,t:'Is your dashboard useful?',k:'Editorial design',d:'Serif headlines and decision-tree diagrams that turn metrics into actions.'},
+ {id:'c5',n:5,t:'Your KPI changed. Check this first.',k:'3D illustration',d:'Isometric 3D visuals guiding readers through a step-by-step check.'},
+ {id:'c6',n:7,t:'Dussehra: ten heads, one challenge',k:'Festive campaign',d:'A festival theme turned into a business message about scattered data.'},
+ {id:'c7',n:8,t:'Make this Diwali a season of smart moves',k:'Checklist carousel',d:'An elegant festive planning checklist for retail business owners.'},
+ {id:'c8',n:6,t:'Where did your media spend go?',k:'Series design',d:'Part of a September series of question-and-reveal posts, with bar charts.'}
+];
+const cg=document.getElementById('cgrid');
+cg.innerHTML=C.map(c=>`<article class="cc rv"><div class="fr"><div class="slides" tabindex="0" aria-label="${c.t}, ${c.n} slides">${Array.from({length:c.n},(_,i)=>`<img src="work/${c.id}-${i+1}.jpg" alt="${c.t}, slide ${i+1}" loading="lazy" width="600" height="750">`).join('')}</div></div><div><small>${c.k}</small><h3>${c.t}</h3><p>${c.d}</p><div class="cbar"><button data-d="-1" aria-label="Previous slide">←</button><button data-d="1" aria-label="Next slide">→</button><span>1 / ${c.n}</span></div></div></article>`).join('');
+cg.querySelectorAll('.cc').forEach(card=>{
+ const s=card.querySelector('.slides'),lab=card.querySelector('.cbar span'),n=s.children.length;
+ const cur=()=>Math.round(s.scrollLeft/s.clientWidth);
+ const go=d=>{const i=Math.max(0,Math.min(n-1,cur()+d));s.scrollTo({left:i*s.clientWidth,behavior:'smooth'})};
+ card.querySelectorAll('.cbar button').forEach(b=>b.onclick=()=>go(+b.dataset.d));
+ s.addEventListener('scroll',()=>{lab.textContent=(cur()+1)+' / '+n},{passive:true});
+ s.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+});
+
+const N=[
+ {id:'n1',k:'Case study',t:'The Dhanteras Split',d:'A jewellery brand, ₹50 lakh of festive media and what actually drove sales.'},
+ {id:'n2',k:'Newsletter',t:'One View',d:'An illustrative story about 8 locations and 5 systems, with key numbers pulled out as big stats.'},
+ {id:'n3',k:'Email',t:'Four questions before lunch',d:'A full email newsletter with questions, a sample answer and a reply-to-engage call to action.'}
+];
+document.getElementById('ngrid').innerHTML=N.map(x=>`<article class="nl rv"><div class="fr"><div class="doc" tabindex="0" aria-label="${x.t}, scroll to read"><img src="work/${x.id}.jpg" alt="${x.t}" loading="lazy"></div></div><small>${x.k}</small><h3>${x.t}</h3><p>${x.d}</p></article>`).join('');
+
+const MK={
+ ads:`<div class="mk"><span class="tag">Illustration</span><div class="sb">${[['Hook','<path d="M40 30h20v10l6 8v62a6 6 0 0 1-6 6H40a6 6 0 0 1-6-6V48l6-8z" fill="#A65F4B"/><rect x="38" y="62" width="24" height="22" fill="#F5F0E8"/>'],['Demo','<rect x="24" y="64" width="52" height="40" rx="6" fill="#302923"/><rect x="28" y="56" width="44" height="12" rx="4" fill="#A65F4B"/><rect x="34" y="78" width="32" height="10" fill="#E5D9C9"/>'],['Call to action','<path d="M28 60h44l-5 48H33z" fill="#302923"/><path d="M72 68h7a8 8 0 0 1 0 16h-9" fill="none" stroke="#302923" stroke-width="4"/><path d="M42 44c0-8 8-8 8-16M54 44c0-8 8-8 8-16" fill="none" stroke="#A65F4B" stroke-width="3" stroke-linecap="round"/>']].map(f=>`<div class="pap"><div class="fr9"><svg viewBox="0 0 100 120">${f[1]}</svg></div><b>${f[0]}</b><i></i><i></i></div>`).join('')}</div></div>`,
+ audit:`<div class="mk"><span class="tag">Illustration</span><div class="au"><div class="pap prof"><div class="bn"></div><div class="av"></div><div class="ln"></div><div class="ln s"></div><div class="ln"></div><div class="ln s"></div></div><ul class="pap"><li><span>!</span>Headline and positioning</li><li><span>!</span>Banner message</li><li class="ok"><span>✓</span>Posting rhythm</li><li><span>!</span>Website user journey</li></ul></div></div>`,
+ web:`<div class="mk"><span class="tag">Illustration</span><div class="pap br"><div class="top"><i></i><i></i><i></i></div><div class="nv"><b>Studio</b><span><i></i><i></i><i></i></span></div><div class="hb"><div><i></i><i></i><i></i><em></em></div><span></span></div><div class="cs"><span></span><span></span><span></span></div></div></div>`
+};
+const cats=[['all','All projects'],['social','Social and carousels'],['video','Video and AI ads'],['strategy','Brand and strategy']];
+const P=[
+ {c:'social',img:'work/c4-1.jpg',t:'Reusable carousel design system',d:'A carousel system for NeoJarvis with several content formats and visual directions, so new posts stay on-brand and fast to make.',k:['Carousels','Canva','Brand design']},
+ {c:'social',w:'Chasing Stripes India',img:'work/tadoba.jpg',t:'Tadoba winter safari poster',d:'A vertical ad poster for a wildlife safari operator: tiger photography, the offer in a clear checklist and a call-to-book strip.',k:['Ad poster','Travel','Offer design']},
+ {c:'strategy',img:'work/c8-1.jpg',t:'NeoJarvis brand and social strategy',d:'Brand voice guidelines, content pillars and a content framework: problem, audience insight, business impact, solution, call to action.',k:['Brand voice','Content pillars','LinkedIn']},
+ {c:'video',w:'Concept project',mk:'ads',t:'AI-assisted product ad concepts',d:'UGC-style ad concepts for hair oil, skincare, coffee and other consumer products: hooks, scripts, scene plans and AI prompts.',k:['UGC ads','AI video','Scripting']},
+ {c:'social',img:'work/n2.jpg',t:'B2B marketing intelligence content',d:'Posts and newsletters explaining fragmented business data, customer journeys, retail performance, and how marketing connects to store sales.',k:['B2B content','Data storytelling']},
+ {c:'video',img:'posters/r9.jpg',t:'Retail footfall forecasting explainer',d:'Visual research and B-roll planning for an explainer video on forecasting store footfall with Google TimesFM.',k:['Explainer video','B-roll planning']},
+ {c:'video',img:'posters/r17.jpg',t:'18+ B-roll reels for NeoJarvis',d:'Short, video-led content for LinkedIn and Instagram, used as an alternative to carousel-heavy posting. The best ones are in the editing reel above.',k:['B-roll editing','Reels','AI tools']},
+ {c:'ux',mk:'audit',t:'LinkedIn and website audit',d:'An audit of the company page, founder profile and website, with fixes for positioning, content quality and user experience.',k:['UX audit','LinkedIn','Website']},
+ {c:'ux',w:'Trimitiy Studios Pvt. Ltd.',mk:'web',t:'Web pages at Trimitiy Studios',d:'Web pages built from website templates during a two-month web development internship.',k:['Web design','Templates']}
+];
+const tabs=document.getElementById('tabs'),grid=document.getElementById('grid');
+const name={...Object.fromEntries(cats),ux:'UI, UX and web'};
+let cur='all';
+try{const s=localStorage.getItem('pf-tab');if(cats.some(c=>c[0]===s))cur=s}catch(e){}
+const draw=()=>{
+ tabs.innerHTML=cats.map(c=>`<button data-c="${c[0]}" aria-pressed="${c[0]===cur}">${c[1]}</button>`).join('');
+ grid.innerHTML=P.filter(p=>cur==='all'||p.c===cur).map(p=>`<article class="card"><div class="vis">${p.img?`<img src="${p.img}" alt="" loading="lazy">`:MK[p.mk]}</div><div class="meta"><b>${name[p.c]}</b><span>${p.w||'NeoJarvis'}</span></div><h3>${p.t}</h3><p>${p.d}</p><div class="chips">${p.k.map(k=>`<span>${k}</span>`).join('<span aria-hidden="true">·</span>')}</div></article>`).join('');
+};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;try{localStorage.setItem('pf-tab',cur)}catch(x){}draw()});
+draw();
+
+const skills=['Social media marketing','Content calendar planning','Carousel design','Short-form video planning','Video editing','AI-assisted content','Prompt engineering','UGC-style ad concepts','Copywriting, hooks and CTAs','Product storytelling','B2B content strategy','Brand positioning','Creative direction','Social media auditing','Visual and data storytelling','Website basics'];
+const tools=['ChatGPT','Claude','Canva','InShot','Instagram','LinkedIn','YouTube'];
+document.getElementById('skl').innerHTML=skills.map(s=>`<span>${s}</span>`).join('');
+document.getElementById('tls').innerHTML=tools.map(s=>`<span>${s}</span>`).join('');
+
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+ const t=b.textContent;
+ try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Select the text to copy'}
+ setTimeout(()=>b.textContent=t,1800);
+}));
+
+const els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add('in'));
+}
+</script>
+</body>
+</html>
